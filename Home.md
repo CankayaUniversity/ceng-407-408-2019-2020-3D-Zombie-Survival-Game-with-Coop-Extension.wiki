@@ -1,7 +1,7 @@
-# Welcome to our 3D Zombie Survival Game Project
+## Welcome to our 3D Zombie Survival Game Project
 
 
-# Group Members
+## Group Members
 
 ### 1. Bilal BATUR
 ### 2. Kaan YILDIZ 
