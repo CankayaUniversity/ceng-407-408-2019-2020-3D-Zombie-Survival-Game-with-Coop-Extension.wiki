@@ -12,4 +12,7 @@
 * ### [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/wiki/Project-Work-Plan)
 * ### [Software Requirements Specifications](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/wiki/Software-Requirements-Specifications)
 * ### [Website](https://bilalbaturr.wixsite.com/survivalgame)
+* ### [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/wiki/Software-Design-Documnet)
+
+
 
