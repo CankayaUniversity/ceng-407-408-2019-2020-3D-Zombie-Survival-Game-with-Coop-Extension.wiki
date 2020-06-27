@@ -13,6 +13,8 @@
 ### ✔2.1 - System Design Approach
 ### ✔2.2 - Used Technologies
 ### ✔2.3 - Architecture Design of Simulation
+### **`    ✔2.3.1 Class Diagram`**
+
 ### **`    ✔2.3.2 Play Menu`**
 
 ### **`✔2.3.3 Options Menu `**
@@ -57,6 +59,8 @@
 **3D Survival Games made and developed with Unity.Our target plaforms has always been Windows.In future we will try to develop same game to Android and IOS or maybe even for Harmony OS with same mechanics and Dynamics.Language is mostly C#.**
 ## _2.3 - Architecture Design of Simulation_
 **Gamers can play multi,single or cooperation modes.Every player will have his/her own score and they will be able to see others score.There will be Tournaments and revards.**
+### **`    2.3.1 Class Diagram`**
+![classdiagramm](https://user-images.githubusercontent.com/48597722/85917852-66420880-b866-11ea-97e3-ac3a3ac37981.png)
 
 ### **`    2.3.2 Play Menu`**
 **Summary: User interact menu.In this menu player can select guns and maps.**
