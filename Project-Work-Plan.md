@@ -1,4 +1,5 @@
-![Ekran Alıntısı](https://user-images.githubusercontent.com/48597722/78984257-7d5a3f80-7b2e-11ea-81fb-653b94ccacb7.PNG)
+![work](https://user-images.githubusercontent.com/48597722/85918328-8673c680-b86a-11ea-9414-a1e688df332f.JPG)
 
 
-![Ekran Alıntısı2](https://user-images.githubusercontent.com/48597722/78984270-864b1100-7b2e-11ea-92fd-2fbde2a9348b.PNG)
+![work2](https://user-images.githubusercontent.com/48597722/85918333-9390b580-b86a-11ea-8eaa-c821b15063ec.JPG)
+
