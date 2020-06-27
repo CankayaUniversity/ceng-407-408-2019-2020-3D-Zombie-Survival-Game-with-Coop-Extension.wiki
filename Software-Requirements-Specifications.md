@@ -52,7 +52,7 @@
 
 ### _**1.3**_  Definitions, Abbreviations, Acronyms
 
-![Ekran Alıntısı3](https://user-images.githubusercontent.com/48597722/78985438-7bde4680-7b31-11ea-8246-2ba88cc7f896.PNG)
+![glossary](https://user-images.githubusercontent.com/48597722/85917759-9ccb5380-b865-11ea-8a0f-25fac4368e3f.JPG)
 
 
 ### _**1.4**_  References
