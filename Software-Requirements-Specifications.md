@@ -82,6 +82,9 @@ _**`Report a problem:`**_ If the user presses the this button, user can report t
 
 _**`Exit :`**_  If the user presses this button , he/she exit the game.
 
+![classdiagram](https://user-images.githubusercontent.com/48597722/85917735-68579780-b865-11ea-8cbe-ed915a52f740.JPG)
+
+
 
 ### _**2.3**_ User Characteristics
 
