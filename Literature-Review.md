@@ -34,7 +34,7 @@
 
 ## Artificial Intelligence and Game Development
 
-**You can see that The non player characters we have recently faced in the games at becoming highly intelligent with the artificial intelligence.The purpose of the video game developers of our time is not to create NPCs to beat the gamers. Their purpose is to give as much sense of enjoyment as possible to the gamers. We can see the implementations of this zombies in many survival games modelling. One of the widely used algorithm in the coding of NPCs is A x (A-star)**
+**You can see that The non player characters we have recently faced in the games at becoming highly intelligent with the artificial intelligence.The purpose of the video game developers of our time is not to create NPCs to beat the gamers. Their purpose is to give as much sense of enjoyment as possible to the gamers. We can see the implementations of this zombies in many survival games modelling. One of the widely used algorithm in the coding of NPCs is A x (A-star).**
 
 ## Zombie Survival Game With Co-op Extension
 
