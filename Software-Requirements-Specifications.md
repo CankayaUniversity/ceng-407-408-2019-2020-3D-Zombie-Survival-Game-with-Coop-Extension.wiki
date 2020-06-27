@@ -38,6 +38,12 @@
 ### ✔  **3.3** Communications Interfaces
 ### ✔  **3.4** Performance Requirements
 ### ✔  **3.5** Safety Requirements
+### ✔  **3.6** Software System Attributes
+### ✔ _**`3.6.1 Portability`**_
+### ✔ _**`3.6.2 Performance`**_
+### ✔ _**`3.6.3 Usability`**_
+
+
 
 
 
@@ -119,6 +125,22 @@ A wired or wireless internet connection is required to enable different devices 
 For an ideal gaming experience, the number of frames per second should be over 30.
 ###   **3.5** Safety Requirements
 Long-term computer use can negatively affect users' lives.
+###   **3.6** Software System Attributes
+
+### _**`3.6.1 Portability`**_
+* The game can be played on microsoft operating systems, the current system must be at least Windows 7, 8 or 10.
+* Many computers with Windows operating systems can run this game.
+
+
+### _**`3.6.2 Performance`**_
+* The game frame rate should be no more than 100 frames per second.
+
+### _**`3.6.3 Usability`**_
+* The game must be designed as playable.
+* The game must be ready for co-op play.
+
+
+
 
 
 
