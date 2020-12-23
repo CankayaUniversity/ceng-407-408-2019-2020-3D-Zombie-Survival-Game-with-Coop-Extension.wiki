@@ -1,11 +1,18 @@
-## Welcome to our 3D Zombie Survival Game Project
+<p align="center">
+  <b><h1> <center> Welcome to 3D Zombie Survival Game Project<center></h1></b><br>
+ <img src="https://i.hizliresim.com/ZmMUjG.png">
+ <h1>Advisor </h1>
+ <h2> <a href="#">Dr. Ali Seydi KEÇELİ</a> <br> </h2>
+
+  <h1>Group Members </h1>
+  <h2> <a href="#">1.Bilal BATUR</a> <br> </h2>
+  <h2> <a href="#">2.Kaan YILDIZ</a> <br> </h2>
+  <h2> <a href="#">3.Uğur Burak YAVUZ </a> <br> </h2>
+  <br><br>
+</p>
 
 
-## Group Members
 
-### 1. Bilal BATUR
-### 2. Kaan YILDIZ 
-### 3. Uğur Burak YAVUZ
 
 ## Documents
 
