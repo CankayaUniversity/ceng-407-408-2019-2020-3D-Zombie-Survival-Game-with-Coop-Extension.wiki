@@ -18,7 +18,7 @@
 * ###   [2.1 Product Perspective](#21--Product--Perspective)
 * ###   [2.2 Product Functions](#22--Product--Functions)
 * ###   [2.3 User Characteristics](#23--User--Characteristics)
-* ###   [2.4 References](#24--Constraints)
+* ###   [2.4 Constraints](#24--Constraints)
 * ###   [2.5 Assumptions and Dependencies](#25--Assumptions-and-Dependencies)
 * ###   [2.6 Apportioning of Requirements](#26--Apportioning-of-Requirements)
 
