@@ -1,15 +1,17 @@
 ## Table of Contents
 
 ## 1. Introduction
+***
 
-### ✔ **1.1**  Purpose
-### ✔ **1.2**  Scope
 
-### ✔ **1.3**  Definitions, Abbreviations, Acronyms
+###  [Purpose](#-_**1.1**_-purpose)
+###  **1.2**  Scope
 
-### ✔ **1.4**  References
+###  **1.3**  Definitions, Abbreviations, Acronyms
 
-### ✔ **1.5**  Overview
+###  **1.4**  References
+
+###  **1.5**  Overview
 
 ## 2. Overall Description
 
