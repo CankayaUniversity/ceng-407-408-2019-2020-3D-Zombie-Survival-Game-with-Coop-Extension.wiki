@@ -1,4 +1,4 @@
-## Table of Contents
+# Table of Contents
 
 ## [1.Introduction](#1-Introduction)
 ***
@@ -47,6 +47,8 @@
 
 
 ## 1. Introduction
+***
+
 
 ### _**1.1**_  Purpose
   The purpose of this document is to present a detailed description of the game project ZSG. It will explain the purpose , features ,interfaces what the game will do.This document is intended for users of the software and also potential developers.
@@ -68,6 +70,8 @@ Mustafa AKKUZU.  “Udemy”.  Unity C# . y.y. 04 April 2020. Web. 12 March 2020
   The remainder of this document includes two chapters. The second chapter describe topics such as product perspective, product functions.The thirth chapter describe topics such as user interface, functional requirements .
 
 ## 2. Overall Description
+***
+
 
 ### _**2.1**_  Product  Perspective
 
@@ -108,6 +112,8 @@ Unfortunately,the multiplayer cannot play games while the user's     internet co
 The application will be created in multiple versions.
 
 ## 3.  Specific Requirements
+
+***
 ### **3.1**  External Interface Requirements
 ***
 
