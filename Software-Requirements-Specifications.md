@@ -1,4 +1,6 @@
-# Table of Contents
+<p align="center">
+  <h1><center>Table of Contents:</center></h1>
+</p>
 
 ## [1.Introduction](#1-Introduction)
 ***
