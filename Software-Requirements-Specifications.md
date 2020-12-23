@@ -40,18 +40,7 @@
 * ####   [_`3.6.2 Performance`_](#362--Performance)
 * ####   [_`3.6.3 Usability`_](#363--Usabiity)
 
-### _**`3.1.1 User Interface`**_
 
-### _**`3.1.2 User Hardware Interfaces`**_
-
-### ✔  **3.2** Software Interfaces
-### ✔  **3.3** Communications Interfaces
-### ✔  **3.4** Performance Requirements
-### ✔  **3.5** Safety Requirements
-### ✔  **3.6** Software System Attributes
-### ✔ _**`3.6.1 Portability`**_
-### ✔ _**`3.6.2 Performance`**_
-### ✔ _**`3.6.3 Usability`**_
 
 
 
