@@ -2,12 +2,12 @@
   <b><h1> <center> Welcome to 3D Zombie Survival Game Project<center></h1></b><br>
  <img src="https://i.hizliresim.com/ZmMUjG.png">
  <h1>Advisor </h1>
- <h2> <a href="#">Dr. Ali Seydi KEÇELİ</a> <br> </h2>
+ <h2> <a href="http://www.cankaya.edu.tr/akademik_birimler/cv/Dr.Öğr.ÜyesiAliSeydiKEÇELİ.html">Dr. Ali Seydi KEÇELİ</a> <br> </h2>
 
   <h1>Group Members </h1>
-  <h2> <a href="#">1.Bilal BATUR</a> <br> </h2>
-  <h2> <a href="#">2.Kaan YILDIZ</a> <br> </h2>
-  <h2> <a href="#">3.Uğur Burak YAVUZ </a> <br> </h2>
+  <h2> <a href="https://github.com/bilal-batur">1.Bilal BATUR</a> <br> </h2>
+  <h2> <a href="https://github.com/kaanyldz98">2.Kaan YILDIZ</a> <br> </h2>
+  <h2> <a href="https://github.com/NAYZA01">3.Uğur Burak YAVUZ </a> <br> </h2>
   <br><br>
 </p>
 
