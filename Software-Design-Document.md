@@ -1,4 +1,10 @@
-## _1.INTRODUCTION_
+<p align="center">
+  <h1><center>Table of Contents:</center></h1>
+</p>
+
+
+## [1.Introduction](#1-Introduction)
+***
 
 ### ✔1.1 - Purpose
 ### ✔1.2 - Glossary
@@ -37,8 +43,8 @@
 
 
 
-
-## _1.INTRODUCTION_
+## 1. Introduction
+***
 
 ### _1.1 - Purpose_
 
