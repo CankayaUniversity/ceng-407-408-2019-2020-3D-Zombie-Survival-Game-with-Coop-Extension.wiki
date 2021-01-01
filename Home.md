@@ -23,8 +23,5 @@
 
 * ### [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/wiki/Project-Work-Plan)
 
-
-
-
-
+* ### [Project Web Page](https://bilalbaturr.wixsite.com/survivalgame)
 
