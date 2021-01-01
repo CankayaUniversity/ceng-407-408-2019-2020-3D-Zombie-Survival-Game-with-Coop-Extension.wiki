@@ -1,1 +1,1 @@
-* ### [Project Web Page](https://bilalbaturr.wixsite.com/survivalgame)
+### [Project Web Page](https://bilalbaturr.wixsite.com/survivalgame)
