@@ -1,6 +1,5 @@
 <p align="center">
-  <b><h1> <center> Welcome to 3D Zombie Survival Game Project<center></h1></b><br>
- <img src="https://i.hizliresim.com/ZmMUjG.png">
+  <b><h1>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Welcome to 3D Zombie Survival Game Project</h1></b><br>
  <h1>Advisor </h1>
  <h2> <a href="http://www.cankaya.edu.tr/akademik_birimler/cv/Dr.Öğr.ÜyesiAliSeydiKEÇELİ.html">Dr. Ali Seydi KEÇELİ</a> <br> </h2>
 
