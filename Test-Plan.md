@@ -53,7 +53,7 @@ This part contains test cases and test plans for SPM. Thanks to the multi player
 
 <b><li>All High and Medium Priority test cases have passed</li>
 
-# 4. REFERENCES
+# 4.  REFERENCES
 ------
 
 <b>(1)</b> 829-1998 — IEEE Standard for Software Test Documentation. 1998. doi:10.1109/IEEESTD.1998.88820. ISBN 0-7381-1443-X.
@@ -62,19 +62,63 @@ This part contains test cases and test plans for SPM. Thanks to the multi player
 
 <b>(3)</b> 1008-1987 - IEEE Standard for Software Unit Testing. 1986. doi:10.1109/IEEESTD.1986.81001. ISBN 0-7381-0400-0.
 
-# 5. TEST DESIGN SPECIFICATIONS
+# 5.  TEST DESIGN SPECIFICATIONS
 ------
 
-## _5.1 Graphical User Interface (GUI)_
+## _5.1  Graphical User Interface (GUI)_
 
-### _`5.1.1 Features to be tested`_
+### _`5.1.1  Features to be tested`_
 
-####  _`5.1.1.1 Play Single Player (GUI.STRTS_BTN)`_
+####  _`5.1.1.1  Single Player (GUI.SPR_EDT)`_
 
-The player who wants to single player game , enters the number 1 in edit text that is called 'Max Players' .
+The player who wants to single player game , enters the 1 in edit text that is called 'Max Players' .
+
+####  _`5.1.1.2  Multi Player  (GUI.MPR_EDT)`_
+
+The player who wants to multiplayer game , enters the least 2 into edit text that is called 'Max Players'.
+
+####  _`5.1.1.3  Login Button (GUI.LGN_BTN)`_
+
+When the user enters any name and clicks the login button, he/she goes to the main menu.
+
+####  _`5.1.1.4  Create Room Button (GUI.CRB_BTN)`_
+
+By clicking the create room button, the user can create lobby.
+
+####  _`5.1.1.5  Join Random Room Button (GUI.JRR_BTN)`_
+
+By clicking the join random room button, the user can join random lobby.
+
+####  _`5.1.1.6  Show Room List Button (GUI.SRL_BTN)`_
+
+By clicking the Showroom list button, the user can show lobbies created by other users.,
+
+####  _`5.1.1.7  Cancel Button (GUI.CCL_BTN)`_
+
+The user can exit the lobby he/she has set up or entered by clicking the cancel button.
+
+####  _`5.1.1.8 Music On/Off Button (GUI.MONF_BTN)`_
+Player clicks the Music On/Off button and turns the music off and on
 
 
+####  _`5.1.1.8 Music On/Off Button (GUI.MONF_BTN)`_
+Player clicks the Music On/Off button and turns the music off and on
 
 
+####  _`5.1.1.9 Click 1 (GUI.CL1_KEY)`_
+The user can take the pistol by pressing the 1 on the computer.
 
+####  _`5.1.1.10 Click 2 (GUI.CL12_KEY)`_
+The user can pick up the AR-15 by pressing 1 on the computer.
 
+####  _`5.1.1.11 Click 3 (GUI.CL3_KEY)`_
+The user can take the pump action shotgun by pressing the 1 on the computer.
+
+####  _`5.1.1.12 Click 4 (GUI.CL4_KEY)`_
+The user can take the bazooka by pressing the 1 on the computer.
+
+####  _`5.1.1.13 Start Game (GUI.STR_BUTTON)`_
+The user clicks the Start Game button and the game will be start.
+
+####  _`5.1.1.14 Leave Game (GUI.LEV_BUTTON)`_
+If the user clicks the leave game button, he/she will leave the game.
