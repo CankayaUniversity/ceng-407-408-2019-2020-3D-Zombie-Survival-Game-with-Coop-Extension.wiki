@@ -2,6 +2,8 @@
   <h1><center>Table of Contents:</center></h1>
 </p>
 
+
+
 ## [1.Introduction](#1-Introduction)
 ***
 
@@ -93,7 +95,14 @@ _**`Report a problem:`**_ If the user presses the this button, user can report t
 
 _**`Exit :`**_  If the user presses this button , he/she exit the game.
 
-![useCaseDiagram](https://user-images.githubusercontent.com/48597722/85917904-d2247100-b866-11ea-8ff5-711a1fb1c819.JPG)
+
+<p align="center">
+  <b> Use Case Diagram </b><br><br>
+  <img width="833" alt="Screenshot 2021-01-04 at 03 10 20" src="https://user-images.githubusercontent.com/48597722/103492247-92080180-4e3a-11eb-86e5-cf494cf078f5.png">
+
+</p>
+
+
 
 
 
