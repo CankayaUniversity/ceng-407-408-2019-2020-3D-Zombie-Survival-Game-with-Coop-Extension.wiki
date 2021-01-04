@@ -18,25 +18,63 @@ The test plan document includes use cases, test cases and test design features.
 
 
 # 2.  FEATURES TO BE TESTED
-
+-------
 This section elicitors a list of all the main features to be tested and a brief explanation.There will be TDS(Test Design Specification) added  at the end of this document for each major feature.
 
 
-## 2.1  Graphical User Interface (GUI)
+## _2.1  Graphical User Interface (GUI)_
 Graphical User Interface splits used in our project. We separated the GUI to seven parts as Create Room, Show Room List,Join Random Room, Single Player Mode, and finally Multi Player Mode.
 
 
-## 2.2  Create Room(CRM)
+## _2.2  Create Room(CRM)_
 This part contains test scenarios and test plans for CRM. Create Room contains two separate buttons that is called cancel and create room. Testing of these functions will be performed by the users while playing the game.Testing of this requirement will be included later in this document.
 
-## 2.2  Show Room List(SRL)
+## _2.3  Show Room List(SRL)_
 This part include test cases and test plans for SRL. The Show Room List shows rooms created by users. Testing of this function is expected to be done by users using this buttons.
 
-## 2.3  Join Random Room (JRR)
+## _2.4  Join Random Room (JRR)_
 This part contains test scenarios and test plans for JRR.Players who playing the Zombie Survival Game by means of Join Random Room button, they can join a room the way that random. Testing of this function is expected to be done by users using this buttons.
 
-## 2.4  Single Player Mode (SPM)
+## _2.5  Single Player Mode (SPM)_
 This part contains test cases and test plans for SPM. Thanks to the single player button, users can play the Zombie Survival Game alone whenever they want. Testing of this function is expected to be done by users using this function.
 
-## 2.5  Multi Player Mode (MPM)
-This part contains test cases and test plans for SPM. Thanks to the multi player button, users can play the Zombie Survival Game with his/her friends whenever they want. Testing of this function is expected to be done by users using this function. 
+## _2.6  Multi Player Mode (MPM)_
+This part contains test cases and test plans for SPM. Thanks to the multi player button, users can play the Zombie Survival Game with his/her friends whenever they want. Testing of this function is expected to be done by users using this function.
+
+
+# 3.  ITEM PASS/FAIL CRITERIA
+-------
+
+## 3.1  _Exit Criteria_
+
+<b><li>99.7% of test scenario are executed</li>
+
+<b><li>99.5% of test cases have passed</li>
+
+<b><li>All High and Medium Priority test cases have passed</li>
+
+# 4. REFERENCES
+------
+
+<b>(1)</b> 829-1998 — IEEE Standard for Software Test Documentation. 1998. doi:10.1109/IEEESTD.1998.88820. ISBN 0-7381-1443-X.
+
+<b>(2)</b> 829-1983 — IEEE Standard for Software Test Documentation. 1983. doi:10.1109/IEEESTD.1983.81615. ISBN 0-7381-1444-8.
+
+<b>(3)</b> 1008-1987 - IEEE Standard for Software Unit Testing. 1986. doi:10.1109/IEEESTD.1986.81001. ISBN 0-7381-0400-0.
+
+# 5. TEST DESIGN SPECIFICATIONS
+------
+
+## _5.1 Graphical User Interface (GUI)_
+
+### _`5.1.1 Features to be tested`_
+
+####  _`5.1.1.1 Play Single Player (GUI.STRTS_BTN)`_
+
+The player who wants to single player game , enters the number 1 in edit text that is called 'Max Players' .
+
+
+
+
+
+
