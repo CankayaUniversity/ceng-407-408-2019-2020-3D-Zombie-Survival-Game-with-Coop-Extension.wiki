@@ -69,56 +69,51 @@ This part contains test cases and test plans for SPM. Thanks to the multi player
 
 ### _`5.1.1  Features to be tested`_
 
-####  _`5.1.1.1  Single Player (GUI.SPR_EDT)`_
 
-The player who wants to single player game , enters the 1 in edit text that is called 'Max Players' .
-
-####  _`5.1.1.2  Multi Player  (GUI.MPR_EDT)`_
-
-The player who wants to multiplayer game , enters the least 2 into edit text that is called 'Max Players'.
-
-####  _`5.1.1.3  Login Button (GUI.LGN_BTN)`_
+####  _`5.1.1.1  Login Button (GUI.LGN_BTN)`_
 
 When the user enters any name and clicks the login button, he/she goes to the main menu.
 
-####  _`5.1.1.4  Create Room Button (GUI.CRB_BTN)`_
+####  _`5.1.1.2  Create Room Button (GUI.CRM_BTN)`_
 
 By clicking the create room button, the user can create lobby.
 
-####  _`5.1.1.5  Join Random Room Button (GUI.JRR_BTN)`_
+####  _`5.1.1.3  Join Random Room Button (GUI.JRR_BTN)`_
 
 By clicking the join random room button, the user can join random lobby.
 
-####  _`5.1.1.6  Show Room List Button (GUI.SRL_BTN)`_
+####  _`5.1.1.4  Show Room List Button (GUI.SRL_BTN)`_
 
 By clicking the Showroom list button, the user can show lobbies created by other users.,
 
-####  _`5.1.1.7  Cancel Button (GUI.CCL_BTN)`_
+####  _`5.1.1.5  Cancel Button (GUI.CCL_BTN)`_
 
 The user can exit the lobby he/she has set up or entered by clicking the cancel button.
 
-####  _`5.1.1.8 Music On/Off Button (GUI.MONF_BTN)`_
+####  _`5.1.1.6 Music On/Off Button (GUI.MONF_BTN)`_
 Player clicks the Music On/Off button and turns the music off and on
 
-
-####  _`5.1.1.8 Music On/Off Button (GUI.MONF_BTN)`_
-Player clicks the Music On/Off button and turns the music off and on
-
-
-####  _`5.1.1.9 Click 1 (GUI.CL1_KEY)`_
-The user can take the pistol by pressing the 1 on the computer.
-
-####  _`5.1.1.10 Click 2 (GUI.CL12_KEY)`_
-The user can pick up the AR-15 by pressing 1 on the computer.
-
-####  _`5.1.1.11 Click 3 (GUI.CL3_KEY)`_
-The user can take the pump action shotgun by pressing the 1 on the computer.
-
-####  _`5.1.1.12 Click 4 (GUI.CL4_KEY)`_
-The user can take the bazooka by pressing the 1 on the computer.
-
-####  _`5.1.1.13 Start Game (GUI.STR_BUTTON)`_
+####  _`5.1.1.7 Start Game (GUI.STR_BUTTON)`_
 The user clicks the Start Game button and the game will be start.
 
-####  _`5.1.1.14 Leave Game (GUI.LEV_BUTTON)`_
+####  _`5.1.1.8 Leave Game (GUI.LEV_BUTTON)`_
 If the user clicks the leave game button, he/she will leave the game.
+
+####  _`5.1.1.9  Single Player (GUI.SPR_EDT)`_
+
+The player who wants to single player game , enters the 1 in edit text that is called 'Max Players' .
+
+####  _`5.1.1.10  Multi Player  (GUI.MPR_EDT)`_
+
+The player who wants to multiplayer game , enters the least 2 into edit text that is called 'Max Players'.
+
+
+### _`5.1.2  Test Cases`_
+
+
+<img width="607" alt="Screenshot 2021-01-05 at 21 19 24" src="https://user-images.githubusercontent.com/48597722/103684205-42414b80-4f9c-11eb-8443-e604b3208829.png"> <br>
+
+<img width="610" alt="Screenshot 2021-01-05 at 21 31 56" src="https://user-images.githubusercontent.com/48597722/103685022-8d0f9300-4f9d-11eb-9776-34bf34c92a78.png"><br>
+
+
+<img width="606" alt="Screenshot 2021-01-05 at 21 20 46" src="https://user-images.githubusercontent.com/48597722/103684303-6c930900-4f9c-11eb-881b-6f046489441b.png">
