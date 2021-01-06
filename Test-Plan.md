@@ -1,5 +1,46 @@
+# Table Contents
+-----
 
-# 1.  Introduction
+* ## [1.INTRODUCTION](#1--INTRODUCTION)
+> * ### [1.2 Overview](#12--Overview)
+>* ### [1.3 Scope](#13--Scope)
+>* ### [1.4 Terminology](#14--Terminology)
+* ## [2.FEATURES TO BE TESTED](#2--FEATURES-TO-BE-TESTED)
+>* ### [2.1 Graphical User Interface (GUI)](#21--Graphical-User-Interface-GUI)
+>* ### [2.2 Create Room (CRM)](#22--Create-Room-CRM)
+>* ### [2.3 Show Room List(SRL)](#23--Show-Room-List-SRL)
+>* ### [2.4 Join Random Room (JRR)](#24--Join-Random-Room-JRR)
+>* ### [2.5 Single Player Mode (SPM)](#25--Single-Player-Mode-SPM)
+>* ### [2.6 Multi Player Mode (MPM)](#26--Multi-Player-Mode-MPM)
+* ## [3. ITEM PASS/FAIL CRITERIA](#3--ITEM-PASS/FAIL-CRITERIA)
+>* ### [3.1 Exit Criteria](#31--Exit-Criteria)
+* ## [4. REFERENCES](#4--REFERENCES)
+* ## [5. TEST DESIGN SPECIFICATIONS](#5--TEST-DESIGN-SPECIFICATIONS)
+>* ### [5.1 Graphical User Interface (GUI)](#51--Graphical-User-Interface-GUI)
+>>* #### [_`5.1.1 Features to be tested`_](#511--Features-to-be-tested)
+>>>* ##### [_`5.1.1.1 Login Button (GUI.LGN_BTN)`_](#5111--Login-Button-GUILGN_BTN)
+>>>* ##### [_`5.1.1.2 Create Room Button (GUI.CRM_BTN)`_](#5112--Create-Room-Button-GUICRM_BTN)
+>>>* ##### [_`5.1.1.3 Join Random Room Button (GUI.JRR_BTN)`_](#5113--Join-Random-Room-Button-GUIJRR_BTN)
+>>>* ##### [_`5.1.1.4 Show Room List Button (GUI.SRL_BTN)`_](#5114--Show-Room-List-Button-GUISRL_BTN)
+>>>* ##### [_`5.1.1.5 Cancel Button (GUI.CCL_BTN)`_](#5115--Cancel-Button-GUICCL_BTN)
+>>>* ##### [_`5.1.1.6 Music On/Off Button (GUI.MONF_BTN)`_](#5116--Music-On/Off-Button-(GUI.MONF_BTN))
+>>>* ##### [_`5.1.1.7 Start Game (GUI.STR_BTN)`_](#5117--Start-Game-GUISTR_BTN)
+>>>* ##### [_`5.1.1.8 Leave Game (GUI.LEV_BTN)`_](#5118--Leave-Game-GUILEV_BTN)
+>>>* ##### [_`5.1.1.9 Single Player (GUI.SPR_EDT)`_](#5119--Single-Player-GUISPR_EDT)
+>>>* ##### [_`5.1.1.10 Multi Player (GUI.MPR_EDT)`_](#51110--Multi-Player-GUIMPR_EDT)
+>>* #### [_`5.1.2 Test Cases`_](#512--Test-Cases)
+>* ## [5.2 Single Player (SPL)](#52--Single-Player-SPL)
+>>* ### [_`5.2.1 Subfeatures to be tested`_](#521-Subfeatures-to-be-tested)
+>>>* #### [_`5.2.1.1. Explore Map (SPL.EXM)`_](#5211--Explore-Map-SPLEXM)
+>* ## [5.3 Multi Player (MPL)](#52--Multi-Player-MPL)
+>>* ### [_`5.3.1 Subfeatures to be tested`_](#531-Subfeatures-to-be-tested)
+>>>* ####  [_`5.3.1.1 Explore Map (MPL.EXM)`_](#531-Explore-Map-MPLEXM)
+>* # [6. Detailed Test Cases](6--Detailed-Test-Cases)
+>>* ## [6.1 GUI.LGN_BTN](6--GUILGN_BTN)
+>>* ## [6.1 GUI.LGN_BTN](6--GUILGN_BTN)
+>>* ## [6.1 GUI.LGN_BTN](6--GUILGN_BTN)
+>>* ## [6.1 GUI.LGN_BTN](6--GUILGN_BTN)
+# 1.  INTRODUCTION
 ------
 
 ## 1.1  Version Control
@@ -26,10 +67,10 @@ This section elicitors a list of all the main features to be tested and a brief 
 Graphical User Interface splits used in our project. We separated the GUI to seven parts as Create Room, Show Room List,Join Random Room, Single Player Mode, and finally Multi Player Mode.
 
 
-## _2.2  Create Room(CRM)_
+## _2.2  Create Room (CRM)_
 This part contains test scenarios and test plans for CRM. Create Room contains two separate buttons that is called cancel and create room. Testing of these functions will be performed by the users while playing the game.Testing of this requirement will be included later in this document.
 
-## _2.3  Show Room List(SRL)_
+## _2.3  Show Room List (SRL)_
 This part include test cases and test plans for SRL. The Show Room List shows rooms created by users. Testing of this function is expected to be done by users using this buttons.
 
 ## _2.4  Join Random Room (JRR)_
@@ -93,10 +134,10 @@ The user can exit the lobby he/she has set up or entered by clicking the cancel 
 ####  _`5.1.1.6 Music On/Off Button (GUI.MONF_BTN)`_
 Player clicks the Music On/Off button and turns the music off and on
 
-####  _`5.1.1.7 Start Game (GUI.STR_BUTTON)`_
+####  _`5.1.1.7 Start Game (GUI.STR_BTN)`_
 The user clicks the Start Game button and the game will be start.
 
-####  _`5.1.1.8 Leave Game (GUI.LEV_BUTTON)`_
+####  _`5.1.1.8 Leave Game (GUI.LEV_BTN)`_
 If the user clicks the leave game button, he/she will leave the game.
 
 ####  _`5.1.1.9  Single Player (GUI.SPR_EDT)`_
@@ -125,7 +166,7 @@ The player who wants to multiplayer game , enters the least 2 into edit text tha
 
 ### _`5.2.1  Subfeatures to be tested`_
 
-#### _`5.2.1.1. Explore Map (SPL.EXM)`_
+#### _`5.2.1.1  Explore Map (SPL.EXM)`_
 
 The player can explore the scene also the player can navigate the map and use weapons.
 
@@ -136,113 +177,117 @@ The player can explore the scene also the player can navigate the map and use we
 
 ### _`5.3.1  Subfeatures to be tested`_
 
-#### _`5.3.1.1. Explore Map (MPL.EXM)`_
+#### _`5.3.1.1  Explore Map (MPL.EXM)`_
 
 The player can explore the scene also the player can navigate the map and use weapons.
 
 <img width="656" alt="Screenshot 2021-01-05 at 22 47 20" src="https://user-images.githubusercontent.com/48597722/103691942-19bf4e80-4fa8-11eb-818f-c8d0e9f6a332.png">
 
-# 6. Detailed Test Cases
+# 6.  Detailed Test Cases
 
-## 6.1 GUI.LGN_BTN
+## 6.1  GUI.LGN_BTN
 <img width="665" alt="test1" src="https://user-images.githubusercontent.com/48597722/103775802-9fdaa400-503f-11eb-8f2d-70b838d16eb2.png">
 
-## 6.2 GUI.CRM_BTN
+## 6.2  GUI.CRM_BTN
 <img width="666" alt="test2" src="https://user-images.githubusercontent.com/48597722/103775810-a1a46780-503f-11eb-8ff7-07d0bd032ee8.png">
 
-## 6.3 GUI.JRR_BTN
+## 6.3  GUI.JRR_BTN
 <img width="664" alt="Test3" src="https://user-images.githubusercontent.com/48597722/103775811-a23cfe00-503f-11eb-9b04-6b2d8d53f3fb.png">
 
-## 6.4 GUI.SRL_BTN
+## 6.4  GUI.SRL_BTN
 <img width="664" alt="Test4" src="https://user-images.githubusercontent.com/48597722/103775812-a2d59480-503f-11eb-9c01-17da4f69ede8.png">
 
-## 6.5 GUI.CCL_BTN
+## 6.5  GUI.CCL_BTN
 <img width="671" alt="Test5" src="https://user-images.githubusercontent.com/48597722/103775813-a36e2b00-503f-11eb-909b-f2eee1c4662c.png">
 
-## 6.6 GUI.MONF_BTN
+## 6.6  GUI.MONF_BTN
 <img width="664" alt="Test6" src="https://user-images.githubusercontent.com/48597722/103775814-a406c180-503f-11eb-9c1d-8ffca3c8d001.png">
 
-## 6.7 GUI.STR_BTN
+## 6.7  GUI.STR_BTN
 <img width="667" alt="test7" src="https://user-images.githubusercontent.com/48597722/103775815-a49f5800-503f-11eb-9ce0-86473626bfff.png">
 
-## 6.8 GUI.LEV_BTN
+## 6.8  GUI.LEV_BTN
 <img width="665" alt="test8" src="https://user-images.githubusercontent.com/48597722/103775819-a537ee80-503f-11eb-86d8-3433ddc0787a.png">
 
-## 6.9 GUI.SPR_EDT
+## 6.9  GUI.SPR_EDT
 <img width="663" alt="test9" src="https://user-images.githubusercontent.com/48597722/103775821-a5d08500-503f-11eb-9438-bedc3cd196ae.png">
 
-## 6.10 GUI.MPR_EDT
+## 6.10  GUI.MPR_EDT
 <img width="667" alt="test10" src="https://user-images.githubusercontent.com/48597722/103775822-a5d08500-503f-11eb-9638-b5e3da383a06.png">
 
-## 6.11 SPL.EXM_01
+## 6.11  SPL.EXM_01
 <img width="660" alt="test11" src="https://user-images.githubusercontent.com/48597722/103775823-a6691b80-503f-11eb-811e-acce0bd68fff.png">
 
-## 6.12 SPL.EXM_02
+## 6.12  SPL.EXM_02
 <img width="664" alt="test12" src="https://user-images.githubusercontent.com/48597722/103775825-a701b200-503f-11eb-862f-1fba0fb45e65.png">
 
 
-## 6.13 SPL.EXM_03
+## 6.13  SPL.EXM_03
 <img width="662" alt="test13" src="https://user-images.githubusercontent.com/48597722/103775828-a701b200-503f-11eb-93ac-1b2479f43c41.png">
 
-## 6.14 SPL.EXM_04
+## 6.14  SPL.EXM_04
 <img width="658" alt="test14" src="https://user-images.githubusercontent.com/48597722/103775832-a79a4880-503f-11eb-8d11-2aabbf2811dd.png">
 
-## 6.15 SPL.EXM_05
+## 6.15  SPL.EXM_05
 <img width="663" alt="test15" src="https://user-images.githubusercontent.com/48597722/103775834-a79a4880-503f-11eb-93e4-ca48f46447bc.png">
 
-## 6.16 SPL.EXM_06
+## 6.16  SPL.EXM_06
 <img width="659" alt="test16" src="https://user-images.githubusercontent.com/48597722/103775835-a832df00-503f-11eb-9174-b78eb1d4350c.png">
 
-## 6.17 SPL.EXM_07
+## 6.17  SPL.EXM_07
 <img width="663" alt="test17" src="https://user-images.githubusercontent.com/48597722/103775837-a832df00-503f-11eb-8098-b651df69c657.png">
 
-## 6.18 SPL.EXM_08
+## 6.18  SPL.EXM_08
 <img width="661" alt="test18" src="https://user-images.githubusercontent.com/48597722/103775839-a8cb7580-503f-11eb-87f5-15e8ce651917.png">
 
-## 6.19 SPL.EXM_09
+## 6.19  SPL.EXM_09
 <img width="660" alt="test19" src="https://user-images.githubusercontent.com/48597722/103775840-a8cb7580-503f-11eb-86e9-985f9b828ad4.png">
 
-## 6.20 SPL.EXM_10
+## 6.20  SPL.EXM_10
 <img width="660" alt="test20" src="https://user-images.githubusercontent.com/48597722/103775841-a9640c00-503f-11eb-852b-63b0e89d4c2c.png">
 
-## 6.21 SPL.EXM_11
+## 6.21  SPL.EXM_11
 <img width="658" alt="test21" src="https://user-images.githubusercontent.com/48597722/103775843-a9640c00-503f-11eb-9510-d53900dd497d.png">
 
-## 6.22 SPL.EXM_12
+## 6.22  SPL.EXM_12
 <img width="657" alt="test22" src="https://user-images.githubusercontent.com/48597722/103775847-a9fca280-503f-11eb-87d2-795072fd3089.png">
 
-## 6.23 MPL.EXM_01
+## 6.23  MPL.EXM_01
 <img width="660" alt="test23" src="https://user-images.githubusercontent.com/48597722/103775848-a9fca280-503f-11eb-81c0-192cf439e017.png">
 
-## 6.24 MPL.EXM_02
+## 6.24  MPL.EXM_02
 <img width="658" alt="test24" src="https://user-images.githubusercontent.com/48597722/103775849-a9fca280-503f-11eb-8d31-113b43a446c8.png">
 
-## 6.25 MPL.EXM_03
+## 6.25  MPL.EXM_03
 <img width="656" alt="test25" src="https://user-images.githubusercontent.com/48597722/103775850-aa953900-503f-11eb-8c6c-9e52debae07a.png">
 
-## 6.26 MPL.EXM_04
+## 6.26  MPL.EXM_04
 <img width="659" alt="test26" src="https://user-images.githubusercontent.com/48597722/103775851-aa953900-503f-11eb-9428-dfefbbcdcfed.png">
 
-## 6.27 MPL.EXM_05
+## 6.27  MPL.EXM_05
 <img width="660" alt="test27" src="https://user-images.githubusercontent.com/48597722/103775852-ab2dcf80-503f-11eb-896b-f1913dfffce6.png">
 
-## 6.28 MPL.EXM_06
+## 6.28  MPL.EXM_06
 <img width="658" alt="test28" src="https://user-images.githubusercontent.com/48597722/103775854-ab2dcf80-503f-11eb-99c3-b3dec863e0fd.png">
 
-## 6.29 MPL.EXM_07
+## 6.29  MPL.EXM_07
 <img width="655" alt="test29" src="https://user-images.githubusercontent.com/48597722/103775855-abc66600-503f-11eb-8483-6e90f6bcfd92.png">
 
-## 6.30 MPL.EXM_08
+## 6.30  MPL.EXM_08
 <img width="651" alt="test30" src="https://user-images.githubusercontent.com/48597722/103775857-abc66600-503f-11eb-8994-470aca14435a.png">
 
-## 6.31 MPL.EXM_09
+## 6.31  MPL.EXM_09
 <img width="652" alt="test31" src="https://user-images.githubusercontent.com/48597722/103775858-ac5efc80-503f-11eb-8147-424130055edc.png">
 
-## 6.32 MPL.EXM_10
+## 6.32  MPL.EXM_10
 <img width="652" alt="test32" src="https://user-images.githubusercontent.com/48597722/103775859-ac5efc80-503f-11eb-8992-eefe07ea459c.png">
 
-## 6.33 MPL.EXM_11
+## 6.33  MPL.EXM_11
 <img width="654" alt="test33" src="https://user-images.githubusercontent.com/48597722/103775860-acf79300-503f-11eb-9f06-6fd61d7edce1.png">
 
-## 6.34 MPL.EXM_12
+## 6.34  MPL.EXM_12
 <img width="654" alt="test34" src="https://user-images.githubusercontent.com/48597722/103775862-acf79300-503f-11eb-8b39-62e7a3ff4b57.png">
+
+
+# 7.  Summary of Test Results
+All cases executed and passed.
