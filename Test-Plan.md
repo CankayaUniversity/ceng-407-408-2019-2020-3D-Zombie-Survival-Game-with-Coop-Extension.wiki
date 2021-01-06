@@ -117,3 +117,35 @@ The player who wants to multiplayer game , enters the least 2 into edit text tha
 
 
 <img width="606" alt="Screenshot 2021-01-05 at 21 20 46" src="https://user-images.githubusercontent.com/48597722/103684303-6c930900-4f9c-11eb-881b-6f046489441b.png">
+
+
+## 5.2  Single Player (SPL)
+
+
+
+### _`5.2.1  Subfeatures to be tested`_
+
+#### _`5.2.1.1. Explore Map (SPL.EXM)`_
+
+The player can explore the scene also the player can navigate the map and use weapons.
+
+<img width="655" alt="Screenshot 2021-01-05 at 22 46 13" src="https://user-images.githubusercontent.com/48597722/103691909-0d3af600-4fa8-11eb-9f5c-a0286c8f2502.png">
+
+
+## 5.3  Multi Player (MPL)
+
+### _`5.3.1  Subfeatures to be tested`_
+
+#### _`5.3.1.1. Explore Map (MPL.EXM)`_
+
+The player can explore the scene also the player can navigate the map and use weapons.
+
+<img width="656" alt="Screenshot 2021-01-05 at 22 47 20" src="https://user-images.githubusercontent.com/48597722/103691942-19bf4e80-4fa8-11eb-818f-c8d0e9f6a332.png">
+
+# 6. Detailed Test Cases
+
+## 6.1 GUI.LGN_BTN
+## 6.1 GUI.LGN_BTN
+## 6.1 GUI.LGN_BTN
+## 6.1 GUI.LGN_BTN
+## 6.1 GUI.LGN_BTN
