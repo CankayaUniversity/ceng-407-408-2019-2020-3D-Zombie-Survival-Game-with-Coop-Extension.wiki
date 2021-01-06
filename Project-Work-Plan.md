@@ -1,5 +1,6 @@
 
 ## Table of Content:
+-----
 
 * ##  [1. Project Work Plan for the second term](#1--Project-Work-Plan-for-the-second-term)
 >* ### [1.1 Project Work Plan (WEEK 1 - WEEK 7)](#11--Project-Work-Plan-WEEK-1---WEEK-7)
@@ -12,10 +13,12 @@
 <br><br>
 
 ## 1.  Project Work Plan for the second term
+------
 
 ### 1.1  Project Work Plan (WEEK 1 - WEEK 7)  
 ------
 <img width="741" alt="Screenshot 2021-01-07 at 00 45 49" src="https://user-images.githubusercontent.com/48597722/103822763-cc171480-5081-11eb-919a-c4a8c4fc3f49.png">
+<br><br>
 
 ### 1.2  Project Work Plan (WEEK 8 - WEEK 14) 
 ------
