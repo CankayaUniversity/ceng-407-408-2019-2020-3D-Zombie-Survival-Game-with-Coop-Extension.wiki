@@ -21,9 +21,10 @@
 
 * ### [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/wiki/Literature-Review)
 
-* ### [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/wiki/Project-Work-Plan)
+* ### [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/files/5778323/Project.Work.Plan.pdf)
 
 * ### [Project Web Page](https://bilalbaturr.wixsite.com/survivalgame)
 
-* ###  [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/wiki/Test-Plan)
+* ###  [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/files/5778400/Test.Plan.pdf)
+
 
