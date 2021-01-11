@@ -71,7 +71,7 @@
 ## _**2.3**_  Architecture Design of Simulation
 **Gamers can play multi,single or cooperation modes.Every player will have his/her own score and they will be able to see others score.There will be Tournaments and revards.**
 ### _**2.3.1**_  Class Diagram
-![classdiagramm](https://user-images.githubusercontent.com/48597722/85917852-66420880-b866-11ea-97e3-ac3a3ac37981.png)
+<img width="1042" alt="Screenshot 2021-01-11 at 22 41 48" src="https://user-images.githubusercontent.com/48597722/104230194-4e2a8300-545e-11eb-99d3-1be0fda63fc2.png">
 
 ### _**2.3.2**_  Play Menu
 **Summary: User interact menu.In this menu player can select guns and maps.**
