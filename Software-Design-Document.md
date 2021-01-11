@@ -20,9 +20,10 @@
 * ###   [2.2 Used Technologies](#22--Used-Technologies)
 * ###   [2.3 Architecture Design of Simulation](#23--Architecture-Design-of-Simulation)
 
-* ###   [2.3.1 Class Diagram](#231--Class-Diagram)
-* ###   [2.3.2 Play Menu](#232--Play-Menu)
-* ###   [2.3.3 Options Menu](#233--Options-Menu)
+>* ####   [2.3.1 Class Diagram](#231--Class-Diagram)
+>* ####   [2.3.2 Activity Diagram](#232--Activity-Diagram)
+>* ####   [2.3.3 Play Menu](#233--Play-Menu)
+>* ####   [2.3.4 Options Menu](#234--Options-Menu)
 
 
 ## [3.EXTERNAL INTERFACE REQUIREMENTS](#3-EXTERNAL-INTERFACE-REQUIREMENTS)
@@ -73,7 +74,10 @@
 ### _**2.3.1**_  Class Diagram
 <img width="1042" alt="Screenshot 2021-01-11 at 22 41 48" src="https://user-images.githubusercontent.com/48597722/104230194-4e2a8300-545e-11eb-99d3-1be0fda63fc2.png">
 
-### _**2.3.2**_  Play Menu
+### _**2.3.2**_  Activity Diagram
+<img width="699" alt="Screenshot 2021-01-11 at 23 05 01" src="https://user-images.githubusercontent.com/48597722/104232564-96977000-5461-11eb-911b-8ba45b6ee3ae.png">
+
+### _**2.3.3**_  Play Menu
 **Summary: User interact menu.In this menu player can select guns and maps.**
 
 **Actor: Player**
@@ -103,7 +107,7 @@
 
 **Priority: High**
 
-### _**2.3.3**_  Options Menu
+### _**2.3.4**_  Options Menu
 
 **Summary:User can start,pause,exit and continue and change settings.**
 
