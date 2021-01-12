@@ -18,7 +18,7 @@
 
 * ### [Software Requirements Specifications](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/wiki/Software-Requirements-Specifications)
 
-* ### [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/files/5804256/SDD.GITHUB.docx)
+* ### [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/files/5804261/SDD.GITHUB-donusturuldu.pdf)
 
 
 * ### [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/files/5778740/Literature.Review.pdf)
