@@ -1,12 +1,12 @@
 <p align="center">
   <b><h1>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to 3D Zombie Survival Game Project</h1></b><br>
- <h1>Advisor </h1>
- <h2> <a href="http://www.cankaya.edu.tr/akademik_birimler/cv/Dr.Öğr.ÜyesiAliSeydiKEÇELİ.html">Dr. Ali Seydi KEÇELİ</a> <br> </h2>
+ <h2>Advisor </h2>
+ <h3> <a href="http://www.cankaya.edu.tr/akademik_birimler/cv/Dr.Öğr.ÜyesiAliSeydiKEÇELİ.html">Dr. Ali Seydi KEÇELİ</a> <br> </h3>
 
-  <h1>Group Members </h1>
-  <h2> <a href="https://github.com/bilal-batur">1.Bilal BATUR</a> <br> </h2>
-  <h2> <a href="https://github.com/kaanyldz98">2.Kaan YILDIZ</a> <br> </h2>
-  <h2> <a href="https://github.com/NAYZA01">3.Uğur Burak YAVUZ </a> <br> </h2>
+  <h2>Group Members </h2>
+  <h3> <a href="https://github.com/bilal-batur">1.Bilal BATUR</a> <br> </h3>
+  <h3> <a href="https://github.com/kaanyldz98">2.Kaan YILDIZ</a> <br> </h3>
+  <h3> <a href="https://github.com/NAYZA01">3.Uğur Burak YAVUZ </a> <br> </h3>
   <br><br>
 </p>
 
