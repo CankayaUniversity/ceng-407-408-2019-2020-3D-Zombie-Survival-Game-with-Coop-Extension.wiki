@@ -28,5 +28,5 @@
 
 * ### [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/files/5801181/Project.Poster-2.pptx)
 
-* <h3> <a href="https://github.com/bilal-batur">Demo Video</a> <br> </h2>
+* <h3> <a href="https://www.youtube.com/watch?v=M-t12gB46R4&feature=youtu.be">Demo Video</a> <br> </h2>
 
