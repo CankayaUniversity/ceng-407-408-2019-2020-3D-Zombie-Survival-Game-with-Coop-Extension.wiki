@@ -98,19 +98,33 @@
 
 ### _**2.2**_  Product  Functions
 
+
+<img width="612" alt="Screenshot 2021-01-13 at 03 08 06" src="https://user-images.githubusercontent.com/48597722/104389581-dd15c900-554c-11eb-819e-8718be439629.png"> <br>
 >* _**`Single Player :`**_  If the player presses this button , the player can start the game alone.
 
+
+<img width="595" alt="Screenshot 2021-01-13 at 03 08 12" src="https://user-images.githubusercontent.com/48597722/104389585-dedf8c80-554c-11eb-97c0-2f70782adc07.png"> <br> <br>
 >* _**`Multi Player :`**_ If the player presses this button , the player can start the game with his friends.
 
+<img width="621" alt="Screenshot 2021-01-13 at 03 08 17" src="https://user-images.githubusercontent.com/48597722/104389586-df782300-554c-11eb-9249-993750635b82.png"> <br>
 >* _**`Create Room : `**_  If the player presses the this button, player can create the lobby.
 
+
+<img width="598" alt="Screenshot 2021-01-13 at 03 08 22" src="https://user-images.githubusercontent.com/48597722/104389589-e010b980-554c-11eb-88c6-62036258126e.png"><br> 
 >* _**`Join Random Room :`**_ if the player presses this button, player can join a random room.
 
+<img width="613" alt="Screenshot 2021-01-13 at 03 08 26" src="https://user-images.githubusercontent.com/48597722/104389591-e0a95000-554c-11eb-8778-0e47a9a475f5.png"> <br>
 >* _**`Show Room List:`**_ If the player presses the this button, player can show room lists.
 
+
+
+<img width="605" alt="Screenshot 2021-01-13 at 03 08 33" src="https://user-images.githubusercontent.com/48597722/104389833-66c59680-554d-11eb-9ed1-896f51113c93.png"> <br>
 >* _**`Restart Game:`**_ If the player presses the this button, player can play again to the ZSG.
 
+<img width="623" alt="Screenshot 2021-01-13 at 03 14 26" src="https://user-images.githubusercontent.com/48597722/104389861-780ea300-554d-11eb-87bc-8f5147715d2a.png"> <br>
 >* _**`Exit :`**_  If the player presses this button , he/she can exit the game mode.
+
+<br><br>
 
 
 <p align="center">
