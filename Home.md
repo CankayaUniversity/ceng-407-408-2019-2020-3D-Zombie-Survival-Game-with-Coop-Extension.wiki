@@ -29,6 +29,8 @@
 
 * ### [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/files/5801181/Project.Poster-2.pptx)
 
+* ### [Ceng 408 Final Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-3D-Zombie-Survival-Game-with-Coop-Extension/files/5873141/Final_PresentationCeng408.pptx)
+
 * <h3> <a href="https://www.youtube.com/watch?v=M-t12gB46R4&feature=youtu.be">Demo Video</a> <br> </h2>
 
 
